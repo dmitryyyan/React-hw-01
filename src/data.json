@@ -1,0 +1,35 @@
+[
+  {
+    "username": "Victoria Chuprina",
+    "tag": "vikti",
+    "location": "Sorochynska 8, Lviv",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/2922/2922506.png",
+    "stats": {
+      "followers": 5603,
+      "views": 4827,
+      "likes": 1308
+    }
+  },
+  {
+    "username": "John Smith",
+    "tag": "johns",
+    "location": "123 Main St, New York",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+    "stats": {
+      "followers": 4200,
+      "views": 3200,
+      "likes": 900
+    }
+  },
+  {
+    "username": "Anna Brown",
+    "tag": "annab",
+    "location": "45 High St, London",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/147/147144.png",
+    "stats": {
+      "followers": 3100,
+      "views": 2900,
+      "likes": 850
+    }
+  }
+]

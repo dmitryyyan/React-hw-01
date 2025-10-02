@@ -1,0 +1,48 @@
+.friendItem {
+    display: flex;
+    flex-direction: column;
+    /* вертикальна карточка */
+    align-items: center;
+    /* центруємо все по горизонталі */
+    gap: 5px;
+    /* відстань між аватаркою, ім’ям і статусом */
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    width: 120px;
+    /* можна змінити на бажану ширину */
+    text-align: center;
+    /* текст по центру */
+    transition: transform 0.2s, box-shadow 0.2s;
+    color:black;
+}
+
+.friendItem:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    
+    object-fit: cover;
+}
+
+.name {
+    font-weight: bold;
+    margin: 0;
+}
+
+.status {
+    font-weight: bold;
+}
+
+.online {
+    color: green;
+}
+
+.offline {
+    color: red;
+}

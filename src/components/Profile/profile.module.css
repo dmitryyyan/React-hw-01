@@ -1,0 +1,46 @@
+.container {
+    width: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #fff;
+    /* білий фон */
+    color: #333;
+    /* темний текст */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.profileInfo {
+    margin-bottom: 15px;
+}
+
+.profileAvatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.profileName,
+.profileTag,
+.profileLocation {
+    margin: 5px 0;
+}
+
+.profileStats {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    padding: 0;
+    margin-top: 15px;
+}
+
+.profileStats li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: bold;
+}
